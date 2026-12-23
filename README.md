@@ -17,7 +17,6 @@ SCoRe (**S**tudent-**C**entered **o**ne-step **Re**inforcement) is a new trainin
 2. **Efficient RL optimization** – Short‑horizon rollouts starting from the correct prefix combined with key‑step rewards yield more stable training and encourage genuine problem‑solving beyond imitation.  
 
 
-
 ## Quick Start
 
 To reproduce SCoRe training, follow three phases:
