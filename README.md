@@ -114,6 +114,8 @@ Modify configs/train/SCoRe_SFT.yaml and data/dataset_info.json to fit your needs
 llamafactory-cli train configs/train/SCoRe_SFT.yaml
 ```
 
+The original Tool-Star dataset we used for SFT may contain data leakage ([link](https://huggingface.co/datasets/dongguanting/Tool-Star-SFT-54K) / [backup](https://huggingface.co/datasets/yaxueaya/Tool-Star-SFT-54K)); this repository has filtered out these samples.
+
 ### SCoRe-RL
 Take the part of MPS-generated trajectories, use **short rollouts + key-step rewards** to move from imitation to genuine problem solving.
 
